@@ -22,6 +22,18 @@
  
 const changelogData = [
     {
+        date: "29/11/2026",
+        entries: [
+            { level: "Arctic Arena", info: "was placed at #33 (Above Prismatic Haze & Below Untitled)" }
+        ]
+    },
+    {
+        date: "28/11/2026",
+        entries: [
+            { level: "Aquatic Auroras", info: "was placed at #5 (Above Eternal Moment & Below Knights Of Thunder)" }
+        ]
+    },
+    {
         date: "25/11/2026",
         entries: [
             { level: "Pagoda", info: "was placed at #2 (Above Citra & Below Kowareta)" }
