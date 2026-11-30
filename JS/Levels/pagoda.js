@@ -7,9 +7,6 @@ export const pagoda = {
         },
 
     thumbnail: "./Resources/TB/Pagoda.png",
-    tags: [
-        "./Resources/Tags/tagNEW.png"
-    ],
  
     link: "https://www.youtube.com/watch?v=cA-7Xqm6rdE",
     rating: "9/10",
