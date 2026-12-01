@@ -8,8 +8,8 @@ export const widestep = {
     thumbnail: "./Resources/TB/no thumbnail.png",
 
     stats: {
-        attempts: "~2.4k",
+        attempts: "~4.3k",
         percent: 11,
-        line2: "77-100 | Would place #1"
+        line2: "59-85, 63-93, 77-100x3 | Would place #1"
     }
 };
